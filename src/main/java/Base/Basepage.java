@@ -30,9 +30,6 @@ public class Basepage {
         return wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
     }
 
-    protected WebElement waitforpresence(By locator) {
-        return wait.until(ExpectedConditions.presenceOfElementLocated(locator));
-    }
 
     protected void enterinput(By locator, String value) {
         WebElement element = waitforvisibiltily(locator);

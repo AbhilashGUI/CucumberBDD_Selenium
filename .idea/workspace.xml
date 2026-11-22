@@ -4,24 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="296cd7c3-00db-49a4-9f12-17bab39eabbc" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Base/Basepage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Driver/DriverManagerThreadLocal.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/POM/Dashboard_page.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/POM/Login_Page.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Utils/PropertyReader.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/Dataproperties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/hooks/hooks1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/runner/runner1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/stepdefinition/loginscheck.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/resources/Login.feature" afterDir="false" />
+    <list default="true" id="296cd7c3-00db-49a4-9f12-17bab39eabbc" name="Changes" comment="Selenuium CucumberBDD">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Base/Basepage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Base/Basepage.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -52,6 +37,7 @@
   &quot;keyToString&quot;: {
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;SONARLINT_PRECOMMIT_ANALYSIS&quot;: &quot;true&quot;,
     &quot;TestNG.runner1.executor&quot;: &quot;Run&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;
@@ -95,6 +81,19 @@
       <option name="presentableId" value="Default" />
       <updated>1794999199328</updated>
     </task>
+    <task id="LOCAL-00001" summary="Selenuium CucumberBDD">
+      <option name="closed" value="true" />
+      <created>1795152105027</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1795152105027</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Selenuium CucumberBDD" />
+    <option name="LAST_COMMIT_MESSAGE" value="Selenuium CucumberBDD" />
   </component>
 </project>
