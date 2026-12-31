@@ -23,13 +23,23 @@ public class DriverManagerThreadLocal {
         dr.remove();
     }
 
+
     public static void init() {
         if (Objects.isNull(DriverManagerThreadLocal.getDriver())) {
+
             EdgeOptions edgeOptions = new EdgeOptions();
             edgeOptions.addArguments("--guest");
             edgeOptions.addArguments("--remote-allow-origins=*");
+
+            // Enable headless mode only when requested
+            if (Boolean.getBoolean("headless")) {
+                edgeOptions.addArguments("--headless=new");
+                edgeOptions.addArguments("--window-size=1920,1080");
+            }
+
             WebDriver driver = new EdgeDriver(edgeOptions);
             driver.manage().window().maximize();
+
             setDriver(driver);
         }
     }
