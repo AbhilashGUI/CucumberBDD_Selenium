@@ -43,6 +43,10 @@ public class Login_Page extends Basepage {
         return this;
     }
 
+    public boolean isLoginPageDisplayed() {
+        return waitforvisibiltily(username).isDisplayed()
+                && waitforvisibiltily(password).isDisplayed();
+    }
     public Dashboard_page login(String user, String pass)
     {
         enterusername(user);

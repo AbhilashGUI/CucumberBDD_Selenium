@@ -36,3 +36,16 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# Local test credentials
+src/main/resources/Dataproperties
+
+# Local credentials
+src/main/resources/Dataproperties
+
+# Generated test reports
+allure-results/
+target/
+
+# IntelliJ local workspace
+.idea/workspace.xml

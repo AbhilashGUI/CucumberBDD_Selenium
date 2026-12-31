@@ -1,0 +1,13 @@
+url=https://app.vwo.com
+
+# Valid test credentials
+valid_username=YOUR_VALID_USERNAME
+valid_password=YOUR_VALID_PASSWORD
+
+# Invalid test credentials
+invalid_username=YOUR_INVALID_USERNAME
+invalid_password=YOUR_INVALID_PASSWORD
+
+# Expected application values
+expected_username=Main Workspace
+error_message=Your email, password, IP address or location did not match

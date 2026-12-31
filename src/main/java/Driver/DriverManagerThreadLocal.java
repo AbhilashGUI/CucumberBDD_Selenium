@@ -8,43 +8,41 @@ import java.util.Objects;
 
 public class DriverManagerThreadLocal {
 
-    private static final ThreadLocal<WebDriver> dr=new ThreadLocal<>();
+    private static final ThreadLocal<WebDriver> dr = new ThreadLocal<>();
 
-    public static void setDriver(WebDriver driverref)
-    {
+    public static void setDriver(WebDriver driverref) {
         dr.set(driverref);
     }
 
-    public static WebDriver getDriver()
-    {
+    public static WebDriver getDriver() {
         return dr.get();
     }
 
     //unload
-    public static void unload()
-    {
+    public static void unload() {
         dr.remove();
     }
 
-    public static void init()
-    {
-        if (Objects.isNull(DriverManagerThreadLocal.getDriver()))
-        {
-            EdgeOptions edgeOptions=new EdgeOptions();
+    public static void init() {
+        if (Objects.isNull(DriverManagerThreadLocal.getDriver())) {
+            EdgeOptions edgeOptions = new EdgeOptions();
             edgeOptions.addArguments("--guest");
             edgeOptions.addArguments("--remote-allow-origins=*");
-            WebDriver driver=new EdgeDriver(edgeOptions);
+            WebDriver driver = new EdgeDriver(edgeOptions);
             driver.manage().window().maximize();
             setDriver(driver);
         }
     }
 
-    public static void down()
-    {
-        if (Objects.nonNull(DriverManagerThreadLocal.getDriver()))
-        {
-            getDriver().quit();
-            unload();
+    public static void down() {
+        WebDriver driver = getDriver();
+
+        if (driver != null) {
+            try {
+                driver.quit();
+            } finally {
+                unload();
+            }
         }
     }
 }
