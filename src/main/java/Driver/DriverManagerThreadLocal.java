@@ -28,6 +28,7 @@ public class DriverManagerThreadLocal {
         if (Objects.isNull(DriverManagerThreadLocal.getDriver())) {
 
             EdgeOptions edgeOptions = new EdgeOptions();
+            System.setProperty("SE_DEBUG", "true");
             edgeOptions.addArguments("--guest");
             edgeOptions.addArguments("--remote-allow-origins=*");
 
